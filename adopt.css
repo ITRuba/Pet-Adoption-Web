@@ -1,0 +1,106 @@
+.adopt-button {
+    background-color: #ff4f7e;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 0.9rem;
+    font-family: 'Cairo', sans-serif;
+    cursor: pointer;
+    border-radius: 8px;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.adopt-button:hover {
+    background-color: #ff8fab;
+}
+
+.cat-card {
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cat-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.cat-card h3 {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.cat-card p {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 5px;
+}
+/* تنسيق نموذج التصفية */
+.filter-container {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.filter-container h3 {
+    color: #ff7b8f;
+    margin-top: 10px;
+    font-size: 30px;
+}
+
+.filter-container div {
+    margin-bottom: 15px;
+}
+.filter-container label {
+    display: inline-block;
+    width: 80px;
+    margin-left: 10px;
+    margin-bottom: 20px;
+    color: #ff5798;
+
+}
+
+.filter-container select {
+    width: 200px;
+    padding: 8px;
+    border: 1px solid #ffb7b7;
+    border-radius: 4px;
+    background-color: #fff;
+    font-size: 14px;
+    color: #000000;
+    cursor: pointer;
+}
+
+.filter-container select:hover {
+    border-color: #ff6294;
+}
+.filter-container select:focus {
+    outline: none;
+    border-color: #e6adad;
+    box-shadow: 0 0 3px rgba(0,0,0,0.2);
+}
+
+.filter-container button {
+    background-color: #ff6b81;
+    color: #f9f9f9;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.filter-container button:hover {
+    background-color: #f6b1bb;
+}

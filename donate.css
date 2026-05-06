@@ -1,0 +1,180 @@
+   /* Reset and general styles */
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding-top: 60px;
+}
+
+/* Header styles */
+header {
+    width: 100%;  /* Make the header take the full width of the screen */
+    background-color: #fff;  /* Set the background color of the header to white */
+    position: fixed;  /* Fix the header at the top of the page */
+    top: 0;  /* Position the header at the top */
+    left: 0;  /* Position the header at the left */
+    padding: 10px 0;  /* Add padding to the top and bottom of the header */
+    z-index: 1000;  /* Ensure the header stays on top of other elements */
+}
+
+header .logo {
+    font-family: 'Changa', sans-serif;  /* Use the Changa font for the logo */
+    font-size: 30px;  /* Set the logo text size */
+    font-weight: 700;  /* Make the logo text bold */
+    background: linear-gradient(to right, #5a1628, #ff8fab);  /* Apply a gradient background to the logo */
+    -webkit-background-clip: text;  /* Clip the background to the text (for older browsers) */
+    background-clip: text;  /* Clip the background to the text */
+    -webkit-text-fill-color: transparent;  /* Make the text color transparent to show the gradient */
+    position: relative;  /* Position the logo relative to its normal position */
+    top: 0;  /* Position it at the top */
+    left: 50%;  /* Center the logo horizontally */
+    transform: translateX(-50%);  /* Correct the positioning to fully center the logo */
+    padding: 8px 20px;  /* Add padding to the logo */
+    z-index: 1001;  /* Ensure the logo stays above other elements */
+}
+
+/* Sidebar styles */
+.sidebar {
+    width: 220px;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 60px;
+    bottom: 0;
+    right: 0;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 999;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+}
+
+.sidebar ul li {
+    margin: 10px 0;
+    width: 100%;
+}
+
+.sidebar ul li a {
+    display: flex;
+    align-items: center;
+    color: #555;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li a.active {
+    background-color: #ff6b81;
+    color: #fff;
+    border-radius: 8px;
+}
+
+.sidebar ul li a i {
+    margin-left: 10px;
+    font-size: 18px;
+}
+
+/* Main content styles */
+main {
+    margin-right: 240px;
+    padding: 20px;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.cats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.cat-card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.cat-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.cat-card h3 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.cat-card p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.cat-card progress {
+    width: 100%;
+    height: 20px;
+    margin-bottom: 10px;
+}
+
+.cat-card input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.cat-card button {
+    background-color: #ff6b81;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.cat-card button:hover {
+    background-color: #ff5268;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        top: 0;
+        padding: 10px;
+    }
+
+    main {
+        margin-right: 0;
+        padding: 10px;
+    }
+
+    .cats-grid {
+        grid-template-columns: 1fr;
+    }
+}

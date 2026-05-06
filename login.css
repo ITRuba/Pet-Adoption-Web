@@ -1,0 +1,141 @@
+/* استدعاء الخطوط العربية */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Changa:wght@300;400;600;700&display=swap');
+
+/* التنسيق العام */
+body {
+    margin: 0;
+    font-family: 'Cairo', sans-serif;
+    background-color: #f7f7f7;
+    color: #333;
+    direction: rtl;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* صندوق المحتوى */
+.content {
+    max-width: 400px;
+    margin: 120px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* العناوين */
+h1 {
+    font-family: 'Almarai', sans-serif;
+    font-weight: 700;
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* الحقول */
+.email,
+.password {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #333;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px 5px 12px 20px; /* مساحة داخلية */
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-top: 8px;
+    font-family: 'Tajawal', 'Cairo', sans-serif;
+    font-size: 1rem;
+    transition: all 0.3s ease-in-out;
+}
+
+/* تأثير التركيز على الحقول */
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-color: #ff4f7e;
+    outline: none;
+    box-shadow: 0 0 5px rgba(255, 79, 126, 0.5);
+}
+
+/* الأيقونات داخل الحقول */
+.sec-2 {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+ion-icon {
+    position: absolute;
+    left: 10px;
+    font-size: 1.2rem;
+    color: #888;
+}
+
+ion-icon.show-hide {
+    right: 10px;
+    cursor: pointer;
+    font-size: 1.4rem;
+    color: #888;
+}
+
+/* الأزرار */
+button {
+    background: linear-gradient(to right, #ff4f7e, #ff8fab);
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-family: 'Cairo', 'Tajawal', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 20px;
+    transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* تذييل الصفحة */
+.footer {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.footer span {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.footer a {
+    color: #ff4f7e;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* تجاوب التصميم */
+@media (max-width: 768px) {
+    .content {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+}

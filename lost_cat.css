@@ -1,0 +1,64 @@
+/* Set the position of the main content below the sidebar */
+main {
+    margin-right: 240px; /* Ensure there is no overlap with the sidebar */
+    padding: 30px;
+    padding-top: 90px; /* Add space from the top to avoid overlap with the header */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Align the content to the left  */
+}
+
+/* Grid layout for the cat images */
+.cats-grid {
+    display: flex;
+    flex-wrap: wrap;  /* Wrap the items to the next line */
+    gap: 15px;  /* Add space between the items */
+    justify-content: flex-end; /* Align images to the right */
+    align-items: flex-start; /* Align images to the top */
+    width: 100%;  /* Full width of the parent container */
+    margin-top: 20px;  /* Add space above the grid */
+    overflow: hidden;  /* Hide any overflowing elements */
+}
+
+/* Cards for displaying the cat information */
+.cat-card {
+    background-color: #fff;
+    border: 1px solid #f1f1f1;  /* Light border around the cards */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);  /* Add shadow for card effect */
+    border-radius: 8px;  /* Round corners */
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 15px;  /* Space below each card */
+    margin-top: 30px;  /* Space above each card */
+    width: 250px;  /* Fixed width for the card */
+    transition: transform 0.3s ease;  /* Smooth transition for hover effect */
+}
+
+/* Adjust the images inside the cards */
+.cat-card img {
+    width: 100%;  /* Make the image take up the full width of the card */
+    height: 150px;  /* Fixed height for the images */
+    object-fit: cover;  /* Ensure the image covers the area without distorting its aspect ratio */
+    border-radius: 8px;  /* Round the image corners */
+}
+
+/* Hover effect for the card */
+.cat-card:hover {
+    transform: translateY(-10px);  /* Raise the card when hovered */
+}
+
+/* Title inside the card */
+.cat-card h3 {
+    font-family: 'Almarai', sans-serif;
+    font-size: 18px;  /* Font size for the cat name */
+    color: #333;  /* Dark color for text */
+    margin: 10px 0;  /* Margin above and below the title */
+}
+
+/* Title of the page */
+h1 {
+    color: #000000;  /* Black color for the title */
+    margin-top: 100px;  /* Add space from the top */
+    margin-right: 260px;  /* Add space from the right to avoid overlap with the sidebar */
+    font-size: 30px;  /* Set a large font size for the main title */
+}

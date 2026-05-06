@@ -1,0 +1,166 @@
+/* Importing fonts */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap');  /* Importing the Tajawal font */
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700&display=swap');  /* Importing the Almarai font */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');  /* Importing the Cairo font */
+@import url('https://fonts.googleapis.com/css2?family=Changa:wght@300;400;600;700&display=swap');  /* Importing the Changa font */
+
+/* General styles for the body */
+body {
+    margin: 0;  /* Remove any default margin */
+    font-family: 'Cairo', sans-serif;  /* Set the default font for the body */
+    background-color: #fff8f8;  /* Set the background color to a light pink */
+    color: #333;  /* Set the text color to a dark gray */
+    direction: rtl;  /* Set the text direction to right-to-left for Arabic */
+    padding: 0;  /* Remove any default padding */
+}
+
+/* Header styles */
+header {
+    width: 100%;  /* Make the header take the full width of the screen */
+    background-color: #fff;  /* Set the background color of the header to white */
+    position: fixed;  /* Fix the header at the top of the page */
+    top: 0;  /* Position the header at the top */
+    left: 0;  /* Position the header at the left */
+    padding: 10px 0;  /* Add padding to the top and bottom of the header */
+    z-index: 1000;  /* Ensure the header stays on top of other elements */
+}
+
+header .logo {
+    font-family: 'Changa', sans-serif;  /* Use the Changa font for the logo */
+    font-size: 30px;  /* Set the logo text size */
+    font-weight: 700;  /* Make the logo text bold */
+    background: linear-gradient(to right, #5a1628, #ff8fab);  /* Apply a gradient background to the logo */
+    -webkit-background-clip: text;  /* Clip the background to the text (for older browsers) */
+    background-clip: text;  /* Clip the background to the text */
+    -webkit-text-fill-color: transparent;  /* Make the text color transparent to show the gradient */
+    position: relative;  /* Position the logo relative to its normal position */
+    top: 0;  /* Position it at the top */
+    left: 50%;  /* Center the logo horizontally */
+    transform: translateX(-50%);  /* Correct the positioning to fully center the logo */
+    padding: 8px 20px;  /* Add padding to the logo */
+    z-index: 1001;  /* Ensure the logo stays above other elements */
+}
+
+/* Sidebar styles */
+.sidebar {
+    width: 220px;  /* Set the sidebar width */
+    background-color: #fff;  /* Set the background color of the sidebar to white */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);  /* Add a shadow to the sidebar */
+    position: fixed;  /* Fix the sidebar on the page */
+    top: 60px;  /* Position it below the header */
+    bottom: 0;  /* Extend the sidebar to the bottom of the page */
+    right: 0;  /* Align the sidebar to the right side */
+    padding: 20px 0;  /* Add padding to the sidebar */
+    display: flex;  /* Use flexbox for layout */
+    flex-direction: column;  /* Stack the items vertically */
+    align-items: center;  /* Align items to the center horizontally */
+    z-index: 999;  /* Ensure the sidebar stays below the header */
+}
+
+.sidebar ul {
+    list-style: none;  /* Remove the default bullet points */
+    padding: 0;  /* Remove the default padding */
+    width: 100%;  /* Make the sidebar links take up the full width */
+}
+
+.sidebar ul li {
+    margin: 10px 0;  /* Add margin between the sidebar items */
+    width: 100%;  /* Ensure the sidebar items take up the full width */
+}
+
+.sidebar ul li a {
+    display: flex;  /* Use flexbox for the links */
+    align-items: center;  /* Align the icon and text vertically */
+    color: #555;  /* Set the text color to a dark gray */
+    text-decoration: none;  /* Remove the underline from links */
+    padding: 10px 20px;  /* Add padding to the links */
+    font-family: 'Tajawal', sans-serif;  /* Use the Tajawal font for the sidebar links */
+    font-size: 16px;  /* Set the font size for the links */
+    transition: all 0.3s;  /* Add a smooth transition for hover effects */
+}
+
+.sidebar ul li a:hover {
+    background-color: #ff6b81;  /* Change background color on hover */
+    color: #fff;  /* Change text color to white on hover */
+    border-radius: 8px;  /* Add rounded corners on hover */
+}
+
+.sidebar ul li a i {
+    margin-left: 10px;  /* Add space between the icon and text */
+    font-size: 18px;  /* Set the font size of the icon */
+}
+
+/* Main content styles */
+main {
+    margin-right: 240px;  /* Create space on the right side for the sidebar */
+    padding: 20px;  /* Add padding to the content */
+    padding-top: 60px;  /* Add space on top to avoid overlapping with the header */
+}
+
+/* Heading styles */
+h2 {
+    font-family: 'Cairo', sans-serif;  /* Use the Cairo font for headings */
+    color: #ff6b81;  /* Set the heading text color */
+    border-bottom: 2px solid #ff6b81;  /* Add a bottom border with the same color */
+    padding-bottom: 5px;  /* Add padding below the heading */
+    margin-bottom: 20px;  /* Add space below the heading */
+    font-size: 22px;  /* Set the font size for headings */
+    font-weight: 700;  /* Make the heading text bold */
+}
+
+/* Card styles for cats and organizations */
+.cat-card, .org-card {
+    background-color: #fff;  /* Set the background color of the cards to white */
+    border: 1px solid #f1f1f1;  /* Add a light border around the cards */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);  /* Add a shadow to the cards */
+    border-radius: 8px;  /* Round the corners of the cards */
+    text-align: center;  /* Center the content inside the card */
+    padding: 10px;  /* Add padding inside the card */
+    margin-bottom: 15px;  /* Add space below each card */
+    transition: transform 0.3s ease;  /* Add a smooth transform effect when hovering */
+}
+
+.cat-card img, .org-card img {
+    width: 100%;  /* Make the images take up the full width of the card */
+    height: 150px;  /* Set a fixed height for the images */
+    object-fit: cover;  /* Ensure the image covers the area without distorting */
+    border-radius: 8px;  /* Round the corners of the image */
+}
+
+/* Hover effect for cards */
+.cat-card:hover, .org-card:hover {
+    transform: translateY(-10px);  /* Raise the card when hovering */
+}
+
+/* Card title styles */
+.cat-card h3, .org-card h3 {
+    font-family: 'Almarai', sans-serif;  /* Use the Almarai font for card titles */
+    font-size: 18px;  /* Set the font size for titles */
+    color: #333;  /* Set the text color to dark gray */
+    margin: 10px 0;  /* Add margin above and below the title */
+}
+
+/* Grid layout for displaying cards */
+.cats-carousel, .cats-grid, .organizations-grid {
+    display: flex;  /* Use flexbox to arrange the items */
+    flex-wrap: wrap;  /* Allow items to wrap to the next line */
+    gap: 15px;  /* Add space between the items */
+}
+
+/* Navigation button styles */
+.carousel-nav {
+    display: inline-block;  /* Make the button display inline */
+    background-color: #ff6b81;  /* Set the background color to pink */
+    color: #fff;  /* Set the text color to white */
+    padding: 8px 12px;  /* Add padding to the button */
+    text-align: center;  /* Center the text inside the button */
+    border-radius: 5px;  /* Add rounded corners to the button */
+    text-decoration: none;  /* Remove the underline from the link */
+    font-family: 'Cairo', sans-serif;  /* Use the Cairo font for the button text */
+}
+
+/* Hover effect for the navigation button */
+.carousel-nav:hover {
+    background-color: #ff4f7e;  /* Change the background color on hover */
+    transition: 0.3s;  /* Add a smooth transition effect */
+}

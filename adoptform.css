@@ -1,0 +1,162 @@
+/* استدعاء الخطوط العربية */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Changa:wght@300;400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    font-family: 'Tajawal', 'Cairo', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #fdf6f6;
+    direction: rtl;
+    line-height: 1.6;
+}
+
+header {
+    background: white;
+    padding: 15px 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Changa', 'Cairo', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    background: linear-gradient(to right, #ff4f7e, #ff8fab);
+
+}
+
+.menu-icons a {
+    color: #666;
+    margin-right: 20px;
+    font-size: 1.2rem;
+    text-decoration: none;
+}
+
+.content {
+    max-width: 800px;
+    margin: 100px auto 40px;
+    padding: 20px;
+}
+
+h1 {
+    font-family: 'Almarai', 'Cairo', sans-serif;
+    font-weight: 700;
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+#cat-details {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.cat-image {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 12px;
+    margin: 20px auto;
+    display: block;
+}
+
+form {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+label {
+    display: block;
+    margin: 15px 0 5px;
+    font-family: 'Cairo', 'Tajawal', sans-serif;
+    font-weight: 600;
+    color: #333;
+}
+/* تنسيق الأزرار بشكل أفقي */
+.radio-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* المسافة بين الأزرار */
+}
+
+/* تنسيق التسميات لتكون بجانب الأزرار */
+.radio-buttons label {
+    font-weight: normal;
+    margin: 0;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-family: 'Tajawal', 'Cairo', sans-serif;
+}
+
+textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+input[type="checkbox"] {
+    margin-left: 10px;
+}
+
+button {
+    background: linear-gradient(to right, #ff4f7e, #ff8fab);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-family: 'Cairo', 'Tajawal', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 20px;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .content {
+        padding: 15px;
+    }
+    
+    form {
+        padding: 20px;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+}
